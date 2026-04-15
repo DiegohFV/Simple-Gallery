@@ -1,0 +1,18 @@
+{
+  "generation_request": {
+    "meta_data": {
+      "task_type": "premium_tennis_campaign_portrait",
+      "style": "photoreal_luxury_sports_editorial",
+      "version": "v1.1_WHITE_TENNIS_WORMS_EYE_RACKET"
+    },
+    "input": {
+      "mode": "image_to_image",
+      "notes": "Create a premium tennis campaign image of a powerful athletic woman photographed from a dramatic worm's-eye view, making her look bold, iconic, and larger-than-life. The composition should feel like a luxury sportswear ad campaign with clean minimal styling and high-fashion athletic energy. Keep the background minimal with a pure bright blue sky only."
+    },
+    "subject": {
+      "gender_presentation": "female",
+      "age_appearance": "young adult",
+      "body_type": "fit athletic physique with elegant proportions",
+      "expression": "confident, focused, powerful",
+      "hair": "sleek high ponytail with dynamic movement",
+      "makeup": "fresh sporty glam with crisp w
